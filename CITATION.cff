@@ -6,15 +6,18 @@ authors:
   - family-names: Mikedakis
     given-names: Georgios
     affiliation: "School of Chemical Engineering, National Technical University of Athens"
+    orcid: "https://orcid.org/0009-0007-0802-8779"
   - family-names: Nikolakopoulos
     given-names: Athanassios
     affiliation: "School of Chemical Engineering, National Technical University of Athens"
+    orcid: "https://orcid.org/0000-0001-9777-5846"
   - family-names: Sarimveis
     given-names: Haralambos
     affiliation: "School of Chemical Engineering, National Technical University of Athens"
+    orcid: "https://orcid.org/0000-0002-8607-9965"
 doi: "10.5281/zenodo.24593020"
 repository-code: "https://github.com/GeorgiosMikedakis/ssbd-mpc-tuning-agnp"
-version: "1.0"
+version: "1.0.1"
 date-released: "2026-11-27"
 keywords:
   - model predictive control
