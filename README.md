@@ -6,7 +6,7 @@ Code and data accompanying the article
 
 School of Chemical Engineering, National Technical University of Athens (NTUA). Archived on Zenodo: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24593020.svg)](https://doi.org/10.5281/zenodo.24593020)
 
-The code tunes the seven weights `x = [q1, r1, ..., r6]` of a dynamic matrix controller (DMC) that regulates the mean particle diameter of a five-reactor continuous AgNP platform. Each tuning is scored by a 24 h closed-loop simulation with three SSbD indicators: indirect CO2 emission deviation (f1), E-factor (f2) and off-specification product (f3, "Lost Product" in the code). TS-EMO and NSGA-II are compared on the two-objective (f1, f2) and three-objective (f1, f2, f3) problems.
+The code tunes the seven weights `x = [q1, r1, ..., r6]` of a dynamic matrix controller (DMC) that regulates the mean particle diameter of a five-reactor continuous AgNP platform. Each tuning is evaluated by a 24 h closed-loop simulation with three SSbD indicators: indirect CO2 emission deviation (f1), E-factor (f2) and off-specification product (f3, "Lost Product" in the code). TS-EMO and NSGA-II are compared on the two-objective (f1, f2) and three-objective (f1, f2, f3) problems.
 
 ## Contents
 
@@ -28,13 +28,13 @@ The code tunes the seven weights `x = [q1, r1, ..., r6]` of a dynamic matrix con
 
 | File | Content |
 |---|---|
-| `dataset_raw.xlsx` | Historical database of 4604 closed-loop simulations; source of the Kennard–Stone initial designs (Section 3.5) |
+| `dataset_raw.xlsx` | Historical dataset of 4604 closed-loop simulations; source of the Kennard–Stone initial designs (Section 3.5) |
 | `baseline.xlsx` | Trial-and-error baseline tuning and its objective values |
 | `NSGAII_Streaming_Evaluations_2D_v5.xlsx`, `TSEMO_Streaming_Evaluations_2D_v6.xlsx` | All designs evaluated in the two-objective runs (weights, objectives, timing) |
 | `NSGAII_Streaming_Evaluations_3D_v1.xlsx`, `TSEMO_Streaming_Evaluations_3D_v8.xlsx` | All designs evaluated in the three-objective runs |
 | `*_Log_*.txt` | Console logs of the successive restarts of each run; the comparison scripts read the wall-clock times from them |
 
-**`results/admissible_tunings.xlsx`**: the 140 admissible designs of the consolidated three-objective front with their objective values (Section 4.3 and Supplementary Information).
+**`results/admissible_tunings.xlsx`**: the 140 admissible designs of the consolidated three-objective front with their objective values (Section 4.3 and Supplementary Material, Table S7).
 
 ## Requirements
 
@@ -51,7 +51,7 @@ Start MATLAB in the repository root and run `setup_paths`. It adds `code/` and T
 2. **Simulate one tuning.** Run `s00_single_Q_R_run`; the tuning is set at the top of the script.
 3. **Re-run the optimizations (several days each).** `NSGAII_Main_2D`, `TSEMO_Main_2D`, `NSGAII_Main_3D` and `TSEMO_Main_3D` start a run from the Kennard–Stone seed. The `*_Continue_*` scripts resume a run from its streaming file and append to it, so work on a copy of `data/` if you want to keep the published evaluations unchanged.
 
-The historical database was generated with random, Latin hypercube and Sobol sampling scripts that are not needed to reproduce the results; they are available from the authors on request.
+The Historical dataset was generated with random, Latin hypercube and Sobol sampling scripts that are not needed to reproduce the results; they are available from the authors on request.
 
 ## Licence
 
