@@ -359,6 +359,7 @@ end
 
 %% --- TSEMO_V4.m Local Functions ---
 
+% Adapted from TS-EMO, (c) 2017 Bradford, Schweidtmann, Lapkin, BSD 2-Clause, see LICENSE-BSD-TSEMO.txt
 function hv=hypervolume_3D(Yfront, r)
 % The mex-file used follows the description of:
 % 'K. Yang, M. Emmerich, A. Deutz and C. M. Fonseca. A
@@ -380,6 +381,7 @@ AYfront=remove_points_above_reference(Yfront, r);
 end
 
 
+% Adapted from TS-EMO, (c) 2017 Bradford, Schweidtmann, Lapkin, BSD 2-Clause, see LICENSE-BSD-TSEMO.txt
 function A=remove_points_above_reference(Afront, r)
 % Clear candidates violating boundary constraints
 [A, ~]=sortrows(Afront);
