@@ -17,8 +17,8 @@ authors:
     orcid: "https://orcid.org/0000-0002-8607-9965"
 doi: "10.5281/zenodo.24593020"
 repository-code: "https://github.com/GeorgiosMikedakis/ssbd-mpc-tuning-agnp"
-version: "1.0.2"
-date-released: "2026-12-18"
+version: "1.0.3"
+date-released: "2026-12-21"
 keywords:
   - Silver Nanoparticles
   - Safe and Sustainable by Design
