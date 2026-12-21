@@ -56,7 +56,7 @@ The Historical dataset was generated with random, Latin hypercube and Sobol samp
 ## Licence
 
 - **Plant model and controller** (`MoM_Model.m`, `DMC.m`, `sim_data.mat`, `Closed_Loop.slx`) originate from Kardamaki et al. (2025) and are distributed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0** licence (`LICENSE-CC-BY-NC-SA.txt`), including any modifications made here.
-- **TS-EMO** is © 2017 E. Bradford, A. M. Schweidtmann and A. Lapkin under the **BSD 2-Clause** licence; the hypervolume helper functions in the TS-EMO driver and comparison scripts are adapted from it and remain under that licence.
+- **TS-EMO** is © 2017 E. Bradford, A. M. Schweidtmann and A. Lapkin under the **BSD 2-Clause** licence; the hypervolume helper functions in the NSGA-II and TS-EMO drivers and in the comparison scripts are adapted from it and remain under that licence (`LICENSE-BSD-TSEMO.txt`).
 - **All other code and data** are © 2026 G. Mikedakis under the **MIT** licence (`LICENSE`).
 
 ## Citation
