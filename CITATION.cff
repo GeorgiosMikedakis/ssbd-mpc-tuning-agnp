@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the article below and this software archive."
-title: "Code and data for: Model Predictive Control tuning guided by Safe and Sustainable by Design criteria in continuous silver nanoparticle synthesis"
+title: "Code and data for: Model Predictive Control tuning guided by Safe and Sustainable by Design criteria in continuous silver nanoparticle synthesis: Evolutionary versus Bayesian multi-objective optimization"
 type: software
 authors:
   - family-names: Mikedakis
@@ -20,13 +20,13 @@ repository-code: "https://github.com/GeorgiosMikedakis/ssbd-mpc-tuning-agnp"
 version: "1.0.2"
 date-released: "2026-12-18"
 keywords:
-  - model predictive control
-  - controller tuning
-  - safe and sustainable by design
-  - Bayesian optimization
-  - TS-EMO
-  - NSGA-II
-  - silver nanoparticles
+  - Silver Nanoparticles
+  - Safe and Sustainable by Design
+  - Dynamic Matrix Control
+  - Controller Tuning
+  - Multi-objective Optimization
+  - Bayesian Optimization
+  - Model Predictive Control
 preferred-citation:
   type: article
   authors:
