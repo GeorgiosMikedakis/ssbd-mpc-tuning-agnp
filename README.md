@@ -21,8 +21,8 @@ The code tunes the seven weights `x = [q1, r1, ..., r6]` of a dynamic matrix con
 | `TSEMO_Main_2D.m`, `TSEMO_Main_Continue_2D.m` | TS-EMO, two objectives: start / resume |
 | `NSGAII_Main_3D.m`, `NSGAII_Main_Continue_3D.m` | NSGA-II, three objectives: start / resume |
 | `TSEMO_Main_3D.m`, `TSEMO_Main_Continue_3D.m` | TS-EMO, three objectives: start / resume |
-| `Algorithm_Comparison_2D_NSGAII_vs_TSEMO_publish_ready.m` | Two-objective benchmark (Section 4.1) |
-| `Algorithm_Comparison_3D_TSEMO_vs_NSGAII_publish_ready.m` | Three-objective benchmark, consolidated front, admissibility screen, TOPSIS (Sections 4.1–4.3) |
+| `Algorithm_Comparison_2D_NSGAII_vs_TSEMO.m` | Two-objective benchmark (Section 4.1) |
+| `Algorithm_Comparison_3D_TSEMO_vs_NSGAII.m` | Three-objective benchmark, consolidated front, admissibility screen, TOPSIS (Sections 4.1–4.3) |
 
 **`data/`**
 
@@ -47,7 +47,7 @@ The code tunes the seven weights `x = [q1, r1, ..., r6]` of a dynamic matrix con
 
 Start MATLAB in the repository root and run `setup_paths`. It adds `code/` and TS-EMO to the path (edit `tsemo_dir` if TS-EMO is not in a sibling folder `../TS-EMO`) and makes `data/` the current folder, because the scripts read and write their files there.
 
-1. **Reproduce the benchmark tables and figures (minutes, no Simulink needed).** Run `Algorithm_Comparison_2D_NSGAII_vs_TSEMO_publish_ready` and `Algorithm_Comparison_3D_TSEMO_vs_NSGAII_publish_ready`. Each creates a time-stamped `Results_...` folder with the hypervolume and timing figures, the milestone and dominance tables, the consolidated front, the admissible set and the TOPSIS rankings.
+1. **Reproduce the benchmark tables and figures (minutes, no Simulink needed).** Run `Algorithm_Comparison_2D_NSGAII_vs_TSEMO` and `Algorithm_Comparison_3D_TSEMO_vs_NSGAII`. Each creates a time-stamped `Results_...` folder with the hypervolume and timing figures, the milestone and dominance tables, the consolidated front, the admissible set and the TOPSIS rankings.
 2. **Simulate one tuning.** Run `s00_single_Q_R_run`; the tuning is set at the top of the script.
 3. **Re-run the optimizations (several days each).** `NSGAII_Main_2D`, `TSEMO_Main_2D`, `NSGAII_Main_3D` and `TSEMO_Main_3D` start a run from the Kennard–Stone seed. The `*_Continue_*` scripts resume a run from its streaming file and append to it, so work on a copy of `data/` if you want to keep the published evaluations unchanged.
 
