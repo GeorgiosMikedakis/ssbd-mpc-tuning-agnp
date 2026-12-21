@@ -354,6 +354,7 @@ end
 
 
 %% --- LOCAL FUNCTIONS ---
+% Adapted from TS-EMO, (c) 2017 Bradford, Schweidtmann, Lapkin, BSD 2-Clause, see LICENSE-BSD-TSEMO.txt
 function hv=hypervolume_2D_local(Yfront, r)
     AYfront=remove_points_above_ref_local(Yfront, r);
     if isempty(AYfront)
@@ -369,6 +370,7 @@ function hv=hypervolume_2D_local(Yfront, r)
     end
 end
 
+% Adapted from TS-EMO, (c) 2017 Bradford, Schweidtmann, Lapkin, BSD 2-Clause, see LICENSE-BSD-TSEMO.txt
 function A=remove_points_above_ref_local(Afront, r)
     [A, ~]=sortrows(Afront);
     for p=1:size(Afront, 2)
