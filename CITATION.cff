@@ -11,6 +11,10 @@ authors:
     given-names: Athanassios
     affiliation: "School of Chemical Engineering, National Technical University of Athens"
     orcid: "https://orcid.org/0000-0001-9777-5846"
+  - family-names: Kardamaki
+    given-names: Argyri
+    affiliation: "School of Chemical Engineering, National Technical University of Athens"
+    orcid: "https://orcid.org/0009-0004-3648-6249"
   - family-names: Sarimveis
     given-names: Haralambos
     affiliation: "School of Chemical Engineering, National Technical University of Athens"
@@ -34,6 +38,8 @@ preferred-citation:
       given-names: Georgios
     - family-names: Nikolakopoulos
       given-names: Athanassios
+    - family-names: Kardamaki
+      given-names: Argyri
     - family-names: Sarimveis
       given-names: Haralambos
   title: "Model Predictive Control tuning guided by Safe and Sustainable by Design criteria in continuous silver nanoparticle synthesis: Evolutionary versus Bayesian multi-objective optimization"

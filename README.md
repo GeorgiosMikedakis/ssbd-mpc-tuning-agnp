@@ -2,7 +2,7 @@
 
 Code and data accompanying the article
 
-> G. Mikedakis, A. Nikolakopoulos, H. Sarimveis, **"Model Predictive Control tuning guided by Safe and Sustainable by Design criteria in continuous silver nanoparticle synthesis: Evolutionary versus Bayesian multi-objective optimization"**, *Computers & Chemical Engineering* (submitted). DOI: _to be added_
+> G. Mikedakis, A. Nikolakopoulos, A. Kardamaki, H. Sarimveis, **"Model Predictive Control tuning guided by Safe and Sustainable by Design criteria in continuous silver nanoparticle synthesis: Evolutionary versus Bayesian multi-objective optimization"**, *Computers & Chemical Engineering* (submitted). DOI: _to be added_
 
 School of Chemical Engineering, National Technical University of Athens (NTUA). Archived on Zenodo: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24593020.svg)](https://doi.org/10.5281/zenodo.24593020)
 
